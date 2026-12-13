@@ -36,11 +36,10 @@
 
 <p align="justify">O primeiro gráfico apresenta as transações no espaço original, relacionando o horário da compra ao seu valor. As transações normais e fraudulentas são exibidas com cores distintas. A visualização permite observar a concentração das transações normais durante o dia e a presença de transações de maior valor durante a madrugada, padrão utilizado na construção dos dados fraudulentos.</p>
 
-**Figura 1 – Distribuição das transações por horário e valor, com destaque para os registros fraudulentos.**
-
-> **Espaço reservado para a figura:** inserir aqui `scatter_hora_valor.png`.
 
 ![Figura 1 – Distribuição das transações no espaço original](fig1.png)
+
+**Figura 1 – Distribuição das transações por horário e valor, com destaque para os registros fraudulentos.**
 
 ## 6. Transformação para o Espaço da Cópula
 
@@ -51,11 +50,10 @@
 
 <p align="justify">Essa transformação coloca as variáveis em uma escala uniforme aproximada, reduzindo a influência direta de suas escalas e distribuições marginais. A representação resultante permite examinar a estrutura de dependência entre as variáveis no espaço transformado.</p>
 
-**Figura 2 – Representação das transações no espaço da cópula após a transformação em postos.**
-
-> **Espaço reservado para a figura:** inserir aqui `copula_space.png`.
 
 ![Figura 2 – Distribuição das variáveis no espaço da cópula](fig2.png)
+
+**Figura 2 – Representação das transações no espaço da cópula após a transformação em postos.**
 
 ## 7. Ajuste da Cópula Gaussiana e Cálculo do Score
 
@@ -84,11 +82,10 @@
 - **Recorrência (Recall):** `86.00%` — significa que, de todas as fraudes que realmente aconteceram, o modelo conseguirá capturar 86%.
 - **F1-Score:** `75.00%` — é a média harmônica que equilibra ambas as métricas para a classe minoritária.
 
+
+![Figura 3 – Curva de Precisão-Recall e ponto recomendado](fig4.png)
+
 **Figura 3 – Curva de Precisão-Recall com indicação do threshold que maximiza o F1-Score.**
-
-> **Espaço reservado para a figura:** inserir aqui `curva_pr_auc_recomendado.png`.
-
-![Figura 3 – Curva de Precisão-Recall e ponto recomendado](fig3.png)
 
 ### Por que este ponto é o recomendado?
 
@@ -107,11 +104,10 @@
 
 <p align="justify">O gráfico seguinte compara as observações originais com as amostras sintéticas geradas pela cópula. Essa comparação visual permite verificar se os dados gerados preservam padrões gerais da distribuição conjunta modelada.</p>
 
+
+![Figura 4 – Comparação entre dados originais e sintéticos](fig3.png)
+
 **Figura 4 – Comparação entre as transações originais e os dados sintéticos gerados pela cópula gaussiana.**
-
-> **Espaço reservado para a figura:** inserir aqui `sintetico.png`.
-
-![Figura 4 – Comparação entre dados originais e sintéticos](fig4.png)
 
 <p align="justify">A geração sintética apresentada não garante a reprodução de todos os aspectos dos dados originais. Em particular, o modelo foi ajustado apenas às variáveis <code>hora</code> e <code>valor</code>; a coluna <code>is_fraud</code> não foi incluída no ajuste. Assim, a amostra sintética não recebe automaticamente rótulos de fraude e não deve ser interpretada como uma base rotulada para treinamento supervisionado.</p>
 
