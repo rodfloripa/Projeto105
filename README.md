@@ -40,7 +40,7 @@
 
 > **Espaço reservado para a figura:** inserir aqui `scatter_hora_valor.png`.
 
-![Figura 1 – Distribuição das transações no espaço original](scatter_hora_valor.png)
+![Figura 1 – Distribuição das transações no espaço original](fig1.png)
 
 ## 6. Transformação para o Espaço da Cópula
 
@@ -55,7 +55,7 @@
 
 > **Espaço reservado para a figura:** inserir aqui `copula_space.png`.
 
-![Figura 2 – Distribuição das variáveis no espaço da cópula](copula_space.png)
+![Figura 2 – Distribuição das variáveis no espaço da cópula](fig2.png)
 
 ## 7. Ajuste da Cópula Gaussiana e Cálculo do Score
 
@@ -88,7 +88,7 @@
 
 > **Espaço reservado para a figura:** inserir aqui `curva_pr_auc_recomendado.png`.
 
-![Figura 4 – Curva de Precisão-Recall e ponto recomendado](curva_pr_auc_recomendado.png)
+![Figura 4 – Curva de Precisão-Recall e ponto recomendado](fig3.png)
 
 ### Por que este ponto é o recomendado?
 
