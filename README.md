@@ -84,11 +84,11 @@
 - **Recorrência (Recall):** `86.00%` — significa que, de todas as fraudes que realmente aconteceram, o modelo conseguirá capturar 86%.
 - **F1-Score:** `75.00%` — é a média harmônica que equilibra ambas as métricas para a classe minoritária.
 
-**Figura 4 – Curva de Precisão-Recall com indicação do threshold que maximiza o F1-Score.**
+**Figura 3 – Curva de Precisão-Recall com indicação do threshold que maximiza o F1-Score.**
 
 > **Espaço reservado para a figura:** inserir aqui `curva_pr_auc_recomendado.png`.
 
-![Figura 4 – Curva de Precisão-Recall e ponto recomendado](fig3.png)
+![Figura 3 – Curva de Precisão-Recall e ponto recomendado](fig3.png)
 
 ### Por que este ponto é o recomendado?
 
@@ -107,11 +107,11 @@
 
 <p align="justify">O gráfico seguinte compara as observações originais com as amostras sintéticas geradas pela cópula. Essa comparação visual permite verificar se os dados gerados preservam padrões gerais da distribuição conjunta modelada.</p>
 
-**Figura 3 – Comparação entre as transações originais e os dados sintéticos gerados pela cópula gaussiana.**
+**Figura 4 – Comparação entre as transações originais e os dados sintéticos gerados pela cópula gaussiana.**
 
 > **Espaço reservado para a figura:** inserir aqui `sintetico.png`.
 
-![Figura 3 – Comparação entre dados originais e sintéticos](sintetico.png)
+![Figura 4 – Comparação entre dados originais e sintéticos](fig3.png)
 
 <p align="justify">A geração sintética apresentada não garante a reprodução de todos os aspectos dos dados originais. Em particular, o modelo foi ajustado apenas às variáveis <code>hora</code> e <code>valor</code>; a coluna <code>is_fraud</code> não foi incluída no ajuste. Assim, a amostra sintética não recebe automaticamente rótulos de fraude e não deve ser interpretada como uma base rotulada para treinamento supervisionado.</p>
 
