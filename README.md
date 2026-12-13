@@ -111,7 +111,7 @@
 
 > **Espaço reservado para a figura:** inserir aqui `sintetico.png`.
 
-![Figura 4 – Comparação entre dados originais e sintéticos](fig3.png)
+![Figura 4 – Comparação entre dados originais e sintéticos](fig4.png)
 
 <p align="justify">A geração sintética apresentada não garante a reprodução de todos os aspectos dos dados originais. Em particular, o modelo foi ajustado apenas às variáveis <code>hora</code> e <code>valor</code>; a coluna <code>is_fraud</code> não foi incluída no ajuste. Assim, a amostra sintética não recebe automaticamente rótulos de fraude e não deve ser interpretada como uma base rotulada para treinamento supervisionado.</p>
 
